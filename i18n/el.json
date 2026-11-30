@@ -1,0 +1,37 @@
+{
+	"@metadata": {
+		"authors": [
+			"Geraki",
+			"Jimkats",
+			"Norhorn"
+		]
+	},
+	"liberty-dark-default": "Να μην αγνοείται",
+	"liberty-dark-dark": "Αγνόηση και ενεργοποίηση σκοτεινής λειτουργίας",
+	"liberty-dark-light": "Αγνόηση και ενεργοποίηση φωτεινής λειτουργίας",
+	"liberty-feed-new": "[Νέο]",
+	"liberty-font-name-default": "προεπιλογή",
+	"liberty-forgot-pw": "Ξεχάσατε τον κωδικό σας;",
+	"liberty-layout-select-1200": "1200px (Προεπιλογή)",
+	"liberty-login": "Σύνδεση",
+	"liberty-login-alter": "Σύνδεση με άλλη μέθοδο",
+	"liberty-login-btn": "Σύνδεση",
+	"liberty-info": "Πληροφορίες",
+	"liberty-recent-discussions": "Πρόσφατες συζητήσεις",
+	"liberty-share": "Κοινοποίηση",
+	"liberty-tooltip-info": "Προβολή πληροφοριών εγγράφου",
+	"liberty-view-more": "Δείτε περισσότερα",
+	"prefs-color": "Ρύθμιση χρώματος",
+	"prefs-ads": "Ρύθμιση διαφημίσεων",
+	"liberty-pref-color-main": "Κύριο χρώμα",
+	"liberty-pref-color-main-help": "Το κύριο χρώμα που θα χρησιμοποιείται σε αυτόν τον ιστότοπο.",
+	"liberty-pref-color-second": "Δευτερεύον χρώμα",
+	"liberty-pref-color-second-help": "Το δευτερεύον χρώμα που θα χρησιμοποιείται σε αυτόν τον ιστότοπο.",
+	"prefs-font": "Προτίμηση γραμματοσειράς",
+	"liberty-pref-fonts": "Επιλέξτε τη γραμματοσειρά που θέλετε να χρησιμοποιήσετε",
+	"liberty-pref-fonts-helplabel": "Βοήθεια",
+	"liberty-pref-ads-header": "Αφαίρεση διαφημίσεων κεφαλίδας.",
+	"liberty-pref-ads-right": "Αφαίρεση διαφημίσεων δεξιά.",
+	"liberty-pref-ads-bottom": "Αφαίρεση διαφημίσεων κάτω μέρους.",
+	"liberty-pref-ads-belowarticle": "Αφαίρεση διαφημίσεων στο χώρο κάτω από το άρθρο"
+}
